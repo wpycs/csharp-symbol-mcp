@@ -1,0 +1,24 @@
+## .NET
+bin/
+obj/
+publish/
+publish2/
+
+## NuGet
+*.nupkg
+*.snupkg
+
+## IDE
+.vs/
+*.user
+*.suo
+*.sln.docstates
+.kiro/
+
+## OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+## Kiro
+# .kiro/
